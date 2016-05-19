@@ -30,7 +30,7 @@ Para la realización del proyecto tenemos 7 semanas operativas. A continuación 
 
 Mockup de la tarea 1:
 
-![image](/uploads/7838951d65e8099c608996f6009bb575/image.png)
+
 
 JORDI: 
 * Aquí no havíem dit de mirar de poder fer canvis directament sobre la graella de Moodle, via injecció de codi al DOM? 
@@ -39,7 +39,7 @@ JORDI:
 
 Mockup de la tarea 2:
 
-![image](/uploads/fcbc5a578796a54f6029c60377561dda/image.png)
+
 
 JORDI:
 * Crec que aquí hauríem de seguir el model que ja té Moodle per veure les notes d'un usuari: tipus taula 2D, amb activitat/categoria per fila i la nota resultant. Així, el profe podria anar posant notes a les activitats a qualificar i que les notes s'anessin actualitzant automàticament. Aquí aniria perfecte un model REST + AJAX.
