@@ -30,6 +30,7 @@ Para la realización del proyecto tenemos 7 semanas operativas. A continuación 
 
 Mockup de la tarea 1:
 
+![image](https://cloud.githubusercontent.com/assets/7501990/15410134/6ae81272-1e18-11e6-8c2c-8dcbe8612e1e.png)
 
 
 JORDI: 
@@ -39,7 +40,7 @@ JORDI:
 
 Mockup de la tarea 2:
 
-
+![image2](https://cloud.githubusercontent.com/assets/7501990/15410164/9b92d6a0-1e18-11e6-81a1-1522e659aae4.png)
 
 JORDI:
 * Crec que aquí hauríem de seguir el model que ja té Moodle per veure les notes d'un usuari: tipus taula 2D, amb activitat/categoria per fila i la nota resultant. Així, el profe podria anar posant notes a les activitats a qualificar i que les notes s'anessin actualitzant automàticament. Aquí aniria perfecte un model REST + AJAX.
