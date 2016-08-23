@@ -6,6 +6,8 @@ Execució només dels testos del meu plugin: `vendor/bin/behat -vv --config /var
 
 ## Requeriments d'execució:
 
+Prèviament a l'execució dels testos hem de fer els dos següents passos:
+
 Executar en una consola la següent comanda: `java -jar /home/dtomefer/Descargas/selenium-server-standalone-2.53.1.jar`.
 
 Executar en una consola la següent comanda: `php -S 127.0.0.1:8000`
