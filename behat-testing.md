@@ -3,3 +3,9 @@ https://github.com/ccle/moodle-automated-testing/wiki/Writing-your-first-custom-
 
 ## Execució de testos
 Execució només dels testos del meu plugin: `vendor/bin/behat -vv --config /var/www/html/behat/behat/behat.yml --tags=@local_gradebook`
+
+## Requeriments d'execució:
+
+Executar en una consola la següent comanda: `java -jar /home/dtomefer/Descargas/selenium-server-standalone-2.53.1.jar`.
+
+Executar en una consola la següent comanda: `php -S 127.0.0.1:8000`
