@@ -12,4 +12,4 @@ Es recomanable executar abans la següent comanda: `php admin/tool/behat/cli/ini
 
 Executar en una consola la següent comanda: `java -jar /home/dtomefer/Descargas/selenium-server-standalone-2.53.1.jar`.
 
-Executar en una consola la següent comanda: `php -S 127.0.0.1:8000`
+Executar en una consola (a la home de moodle) la següent comanda: `php -S 127.0.0.1:8000`
